@@ -171,6 +171,7 @@ in
 
     kitty
     fastfetch
+    glow
   ];
 
   xdg.mime.enable = true;
