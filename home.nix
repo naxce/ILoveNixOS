@@ -264,6 +264,19 @@ in
     mimeType = [ "x-scheme-handler/nxm" ];
   };
 
+  xdg.desktopEntries.ferry = {
+    name = "Ferry";
+    genericName = "Messenger";
+    exec = "ferry %U";
+    icon = "/data/Coding/Linux/Ferry/ferry.svg";
+    terminal = false;
+    categories = [
+      "Network"
+      "InstantMessaging"
+    ];
+    settings.StartupWMClass = "ferry";
+  };
+
   xdg.mimeApps.defaultApplications."x-scheme-handler/nxm" = "vortex.desktop";
 
   home.packages = [
@@ -291,6 +304,10 @@ in
     (pkgs.writeShellScriptBin "hotkeys" ''
       export PATH="${pkgs.fzf}/bin:${pkgs.util-linux}/bin:$PATH"
       exec "$HOME/NixOS/Scripts/hotkeys.sh"
+    '')
+
+    (pkgs.writeShellScriptBin "ferry" ''
+      exec /data/Coding/Linux/Ferry/ferry "$@"
     '')
   ];
 
