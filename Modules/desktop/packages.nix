@@ -34,7 +34,6 @@ in
     inputs.frepo.packages.${pkgs.system}.sylvaris
 
     os-prober
-    refind
     efibootmgr
 
     home-manager
