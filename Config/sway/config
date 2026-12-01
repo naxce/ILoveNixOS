@@ -67,7 +67,7 @@ bindsym $mod+Tab exec sylvaris switcher next
 bindsym $mod+e exec $fileManager
 bindsym $mod+b exec zen-beta
 bindsym $mod+k exec kitty --class airpods --name airpods -e zsh -ic 'ap'
-bindsym $mod+n exec ferdium
+bindsym $mod+n exec ferry
 bindsym $mod+l exec sylvaris lock
 bindsym $mod+shift+l exec sylvaris power
 bindsym $mod+F1 exec kitty --class hotkeys-menu --name hotkeys-menu --title "Hotkeys" -e hotkeys

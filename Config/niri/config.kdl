@@ -159,7 +159,7 @@ binds {
     Alt+Tab    hotkey-overlay-title="Window switcher" { spawn "sylvaris" "switcher" "next"; }
     Mod+E      hotkey-overlay-title="File manager" { spawn "sylvaris files open"; }
     Mod+B      hotkey-overlay-title="Browser" { spawn "zen-beta"; }
-    Mod+N      { spawn "ferdium"; }
+    Mod+N      { spawn "ferry"; }
     Mod+K      { spawn "kitty" "--class" "airpods" "--name" "airpods" "-e" "zsh" "-ic" "ap"; }
     Mod+M      { spawn "sylvaris" "notify"; }
     Mod+V      { spawn "sylvaris" "clip" "toggle"; }

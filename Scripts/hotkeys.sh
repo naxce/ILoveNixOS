@@ -353,7 +353,7 @@ Super + ` or Super + Shift + M	The "minimized" workspace (scratchpad stand-in)
 Super + Return	Terminal
 Super + Space	App launcher
 Super + Tab / Alt + Tab	Window switcher (SylSwitch)
-Super + E / B / N / K	Files / browser / Ferdium / AirPods
+Super + E / B / N / K	Files / browser / Ferry / AirPods
 Super + L	Lock
 Super + Shift + L	Power menu
 Super + M / V / C	Notifications / clipboard / colour picker
