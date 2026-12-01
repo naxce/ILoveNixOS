@@ -123,7 +123,7 @@ in
 
     vesktop
     discord
-    ferry
+    ferdium
     cider-2
     telegram-desktop
     bitwarden-desktop
