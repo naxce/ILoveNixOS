@@ -450,72 +450,17 @@ in
 
       cmatrix = "cmatrix -C white";
 
-      nixall = ''
-        wipe
-        cd ~/NixOS || exit
-        nix flake update
-        git add .
-        msg="$*"; [ -n "$msg" ] || msg="Update Commit"
-        git commit -m "$msg" || true
-        git pull --rebase origin main
-        git push origin main
-        sudo nixos-rebuild switch --flake .
-        home-manager switch --flake ~/NixOS
-        sudo nix-collect-garbage -d
-        nix-collect-garbage -d
-        hyprctl reload
-        hyprctl configerrors
-        swaymsg reload
-      '';
+      nixall = ''wipe && "$HOME/NixOS/Scripts/nixflow.sh" all'';
 
-      nixtest = ''
-        wipe
-        cd ~/NixOS || exit
-        nix flake check
-        nixos-rebuild test --flake .
-        home-manager build --flake ~/NixOS
-        hyprctl configerrors
-      '';
+      nixtest = ''wipe && "$HOME/NixOS/Scripts/nixflow.sh" test'';
 
-      nixos = ''
-        wipe
-        cd ~/NixOS || exit
-        git add .
-        msg="$*"; [ -n "$msg" ] || msg="Update Commit"
-        git commit -m "$msg" || true
-        git pull --rebase origin main
-        git push origin main
-        sudo nixos-rebuild switch --flake .
-      '';
+      nixos = ''wipe && "$HOME/NixOS/Scripts/nixflow.sh" os'';
 
-      nixup = ''
-        wipe
-        cd ~/NixOS || exit
-        nix flake update
-        git add .
-        msg="$*"; [ -n "$msg" ] || msg="Update Commit"
-        git commit -m "$msg" || true
-        git pull --rebase origin main
-        git push origin main
-        sudo nixos-rebuild switch --flake .
-      '';
+      nixup = ''wipe && "$HOME/NixOS/Scripts/nixflow.sh" up'';
 
-      nixbuild = ''
-        wipe
-        cd ~/NixOS || exit
-        sudo nixos-rebuild switch --flake .
-      '';
+      nixbuild = ''wipe && "$HOME/NixOS/Scripts/nixflow.sh" build'';
 
-      nixhome = ''
-        wipe
-        cd ~/NixOS || exit
-        git add .
-        msg="$*"; [ -n "$msg" ] || msg="Update Commit"
-        git commit -m "$msg" || true
-        git pull --rebase origin main
-        git push origin main
-        home-manager switch --flake ~/NixOS
-      '';
+      nixhome = ''wipe && "$HOME/NixOS/Scripts/nixflow.sh" home'';
 
       ap = ''
         wipe

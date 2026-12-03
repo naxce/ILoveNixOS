@@ -31,6 +31,13 @@
     "nix-command"
     "flakes"
   ];
+  nix.settings.allow-dirty-locks = true;
+  nix.settings.warn-dirty = false;
+
+  programs.nh = {
+    enable = true;
+    flake = "/home/naxce/NixOS";
+  };
 
   programs.sylvaris.cameraSwitch.enable = true;
   programs.sylvaris.fileChooser.enable = true;
