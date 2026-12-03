@@ -31,7 +31,8 @@ in
 
   environment.systemPackages = with pkgs; [
 
-    inputs.frepo.packages.${pkgs.system}.sylvaris
+    # inputs.frepo.packages.${pkgs.system}.sylvaris
+    inputs.sylvaris.packages.${pkgs.system}.sylvaris
 
     os-prober
     efibootmgr

@@ -6,8 +6,11 @@
 }:
 
 let
+  # sylvarisScript = "${
+  #   inputs.frepo.packages.${pkgs.stdenv.hostPlatform.system}.sylvaris
+  # }/share/sylvaris/helpers/browser.js";
   sylvarisScript = "${
-    inputs.frepo.packages.${pkgs.stdenv.hostPlatform.system}.sylvaris
+    inputs.sylvaris.packages.${pkgs.stdenv.hostPlatform.system}.sylvaris
   }/share/sylvaris/helpers/browser.js";
   mullvad = "https://base.dns.mullvad.net/dns-query";
 

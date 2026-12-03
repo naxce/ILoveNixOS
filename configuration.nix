@@ -8,7 +8,8 @@
 {
   imports = [
     ./hardware-configuration.nix
-    inputs.frepo.nixosModules.sylvaris
+    # inputs.frepo.nixosModules.sylvaris
+    inputs.sylvaris.nixosModules.sylvaris
     inputs.vice.nixosModules.default
 
     ./Modules/desktop/hyprland.nix

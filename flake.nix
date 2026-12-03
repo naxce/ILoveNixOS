@@ -12,6 +12,10 @@
       url = "git+https://github.com/fatumorg/Frepo?shallow=1";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    sylvaris = {
+      url = "git+file:///data/Coding/Linux/Sylvaris";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     vice = {
       url = "git+https://github.com/eklonofficial/Vice?shallow=1";
       inputs.nixpkgs.follows = "nixpkgs";

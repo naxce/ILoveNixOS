@@ -26,7 +26,8 @@ in
   home.homeDirectory = "/home/naxce";
 
   imports = [
-    inputs.frepo.homeManagerModules.sylvaris
+    # inputs.frepo.homeManagerModules.sylvaris
+    inputs.sylvaris.homeManagerModules.sylvaris
     ./Modules/home/browsers.nix
   ];
 
@@ -188,9 +189,10 @@ in
     gtk-application-prefer-dark-theme=1
   '';
 
+  # cmd=${pkgs.writeShellScript "sylvaris-choose" ''exec ${inputs.frepo.packages.${pkgs.system}.sylvaris}/bin/sylvaris choose "$@"''}
   xdg.configFile."xdg-desktop-portal-termfilechooser/config".text = ''
     [filechooser]
-    cmd=${pkgs.writeShellScript "sylvaris-choose" ''exec ${inputs.frepo.packages.${pkgs.system}.sylvaris}/bin/sylvaris choose "$@"''}
+    cmd=${pkgs.writeShellScript "sylvaris-choose" ''exec ${inputs.sylvaris.packages.${pkgs.system}.sylvaris}/bin/sylvaris choose "$@"''}
     default_dir=$HOME
     create_help_file=0
     open_mode=suggested
