@@ -450,17 +450,17 @@ in
 
       cmatrix = "cmatrix -C white";
 
-      nixall = ''wipe && "$HOME/NixOS/Scripts/nixflow.sh" all'';
+      nixall = ''wipe && ~/NixOS/Scripts/nixflow.sh all'';
 
-      nixtest = ''wipe && "$HOME/NixOS/Scripts/nixflow.sh" test'';
+      nixtest = ''wipe && ~/NixOS/Scripts/nixflow.sh test'';
 
-      nixos = ''wipe && "$HOME/NixOS/Scripts/nixflow.sh" os'';
+      nixos = ''wipe && ~/NixOS/Scripts/nixflow.sh os'';
 
-      nixup = ''wipe && "$HOME/NixOS/Scripts/nixflow.sh" up'';
+      nixup = ''wipe && ~/NixOS/Scripts/nixflow.sh up'';
 
-      nixbuild = ''wipe && "$HOME/NixOS/Scripts/nixflow.sh" build'';
+      nixbuild = ''wipe && ~/NixOS/Scripts/nixflow.sh build'';
 
-      nixhome = ''wipe && "$HOME/NixOS/Scripts/nixflow.sh" home'';
+      nixhome = ''wipe && ~/NixOS/Scripts/nixflow.sh home'';
 
       ap = ''
         wipe

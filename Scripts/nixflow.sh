@@ -146,7 +146,7 @@ gitsync() {
 
 system() {
     stage system "build and switch"
-    nh os switch "$flake" -H "$host" || exit 1
+    sudo /run/current-system/sw/bin/nh os switch "$flake" -H "$host" -R || exit 1
 }
 
 home() {
@@ -156,7 +156,7 @@ home() {
 
 clean() {
     stage clean "old generations and garbage"
-    nh clean all || exit 1
+    sudo /run/current-system/sw/bin/nh clean all || exit 1
 }
 
 reload() {
@@ -189,7 +189,7 @@ check() {
 
 trial() {
     stage system "build and activate, not as boot default"
-    nh os test "$flake" -H "$host" || exit 1
+    sudo /run/current-system/sw/bin/nh os test "$flake" -H "$host" -R || exit 1
 }
 
 homebuild() {
