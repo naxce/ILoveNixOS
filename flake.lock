@@ -133,7 +133,7 @@
         "dirtyRev": "3d9f8e3aaf41ee1c70ac96cd4b386cbd0ceb48f7-dirty",
         "dirtyShortRev": "3d9f8e3-dirty",
         "lastModified": 1797179212,
-        "narHash": "sha256-ry0p1O5QSyauLJsqSd4klcIOuh6tjo4Cfv/LvFfeq80=",
+        "narHash": "sha256-YUkvYhfW+/x6xUlVpSKkLNWZwJw/m2V6BwOWguRnC4I=",
         "type": "git",
         "url": "file:///data/Coding/Linux/Sylvaris"
       },
@@ -149,10 +149,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796520516,
-        "narHash": "sha256-3JDA0d+CCYfgbAE7mW0ljL+DaHelJDny+7h66OwU5jc=",
+        "lastModified": 1797187144,
+        "narHash": "sha256-pkL+HF0lj0Kx7RtLCxFyox4J9LHSgl0xXp4BFyi1I2c=",
         "ref": "refs/heads/main",
-        "rev": "4c629049100083a3cd394860499e251da28fde69",
+        "rev": "b9bde049adb860c7d7126c911825b67375a0d33e",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/eklonofficial/Vice"
