@@ -46,10 +46,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796344066,
-        "narHash": "sha256-w0IRhnckAWhamHaE7Rl+k8l02HcOPoZIe6+YkVHbZgs=",
+        "lastModified": 1797176032,
+        "narHash": "sha256-NQGq/HliXuIDB5nEE2ZxYmded6EL+GpzgPKUwDR7qsM=",
         "ref": "refs/heads/main",
-        "rev": "e465682b9a43c868c2efbc55620cec8524896d62",
+        "rev": "81daf66aa33a4e0e73ff9d30324a71ca945e8171",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/fatumorg/Frepo"
@@ -130,10 +130,10 @@
         ]
       },
       "locked": {
-        "dirtyRev": "56c4013fdda6264d97bd883f191778f1f97233da-dirty",
-        "dirtyShortRev": "56c4013-dirty",
-        "lastModified": 1797175967,
-        "narHash": "sha256-6Q81E7m2znKFfThS5BHrQsoruUXZ/TptDZkflzaI3Qo=",
+        "dirtyRev": "3d9f8e3aaf41ee1c70ac96cd4b386cbd0ceb48f7-dirty",
+        "dirtyShortRev": "3d9f8e3-dirty",
+        "lastModified": 1797179212,
+        "narHash": "sha256-ry0p1O5QSyauLJsqSd4klcIOuh6tjo4Cfv/LvFfeq80=",
         "type": "git",
         "url": "file:///data/Coding/Linux/Sylvaris"
       },
