@@ -61,12 +61,19 @@
   security.polkit.enable = true;
 
   fonts.fontconfig.defaultFonts = {
-    sansSerif = [ "Inter" ];
-    serif = [ "Inter" ];
+    sansSerif = [
+      "Inter"
+      "Apple Color Emoji"
+    ];
+    serif = [
+      "Inter"
+      "Apple Color Emoji"
+    ];
     monospace = [
       "JetBrainsMono Nerd Font"
       "JetBrains Mono"
+      "Apple Color Emoji"
     ];
-    emoji = [ "Twemoji Color Emoji" ];
+    emoji = [ "Apple Color Emoji" ];
   };
 }

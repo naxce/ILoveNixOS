@@ -30,6 +30,7 @@ let
   policies.ExtensionSettings = extensions;
 
   shared = {
+    "font.name-list.emoji" = "Apple Color Emoji";
     "browser.contentblocking.category" = "custom";
     "browser.sessionstore.interval" = 15000;
     "media.peerconnection.ice.default_address_only" = true;

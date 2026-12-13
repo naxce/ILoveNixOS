@@ -203,39 +203,77 @@ in
     enable = true;
 
     defaultFonts = {
-      sansSerif = [ "Inter" ];
-      serif = [ "Inter" ];
+      sansSerif = [
+        "Inter"
+        "Apple Color Emoji"
+      ];
+      serif = [
+        "Inter"
+        "Apple Color Emoji"
+      ];
       monospace = [
         "JetBrainsMono Nerd Font"
         "JetBrains Mono"
+        "Apple Color Emoji"
       ];
-      emoji = [ "Twemoji Color Emoji" ];
+      emoji = [ "Apple Color Emoji" ];
     };
   };
 
-  xdg.configFile."fontconfig/conf.d/10-emoji.conf".text = ''
-    <?xml version="1.0"?>
-    <!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">
-    <fontconfig>
-
-      <alias>
-        <family>emoji</family>
-        <prefer>
-          <family>Twemoji Color Emoji</family>
-        </prefer>
-      </alias>
-
-      <match target="pattern">
-        <test name="family" qual="any">
-          <string>emoji</string>
-        </test>
-        <edit name="family" mode="prepend" binding="strong">
-          <string>Twemoji Color Emoji</string>
-        </edit>
-      </match>
-
-    </fontconfig>
-  '';
+  xdg.configFile."fontconfig/conf.d/10-emoji.conf".text =
+    let
+      others = [
+        "Noto Color Emoji"
+        "Noto Emoji"
+        "Twemoji"
+        "Twemoji Mozilla"
+        "Twitter Color Emoji"
+        "Twemoji Color Emoji"
+        "Segoe UI Emoji"
+        "EmojiOne Color"
+        "JoyPixels"
+        "Blobmoji"
+      ];
+      generic = {
+        sans-serif = config.fonts.fontconfig.defaultFonts.sansSerif;
+        serif = config.fonts.fontconfig.defaultFonts.serif;
+        monospace = config.fonts.fontconfig.defaultFonts.monospace;
+      };
+      strings = pkgs.lib.concatMapStrings (family: "<string>${family}</string>");
+      fallback = name: families: ''
+        <match target="pattern">
+          <test name="family" qual="any"><string>${name}</string></test>
+          <edit name="family" mode="append" binding="strong">${strings families}</edit>
+        </match>
+      '';
+      remap = family: ''
+        <match target="pattern">
+          <test name="family" qual="any"><string>${family}</string></test>
+          <edit name="family" mode="assign" binding="strong"><string>Apple Color Emoji</string></edit>
+        </match>
+      '';
+    in
+    ''
+      <?xml version="1.0"?>
+      <!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">
+      <fontconfig>
+        <selectfont>
+          <rejectfont>
+            ${pkgs.lib.concatMapStrings (family: "<pattern><patelt name=\"family\"><string>${family}</string></patelt></pattern>") others}
+          </rejectfont>
+        </selectfont>
+        <alias>
+          <family>emoji</family>
+          <prefer><family>Apple Color Emoji</family></prefer>
+        </alias>
+        <match target="pattern">
+          <test name="family" qual="any"><string>emoji</string></test>
+          <edit name="family" mode="prepend" binding="strong"><string>Apple Color Emoji</string></edit>
+        </match>
+        ${pkgs.lib.concatMapStrings remap others}
+        ${pkgs.lib.concatStrings (pkgs.lib.mapAttrsToList fallback generic)}
+      </fontconfig>
+    '';
 
   xdg.desktopEntries."zen-beta" = {
     name = "Zen Browser";
