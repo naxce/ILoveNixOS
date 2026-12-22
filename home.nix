@@ -610,7 +610,7 @@ in
 
       vmkali = "~/NixOS/Scripts/vm-mount.sh on kali";
       vmwin = "~/NixOS/Scripts/vm-mount.sh on win11";
-      vmoff = "~/NixOS/Scripts/vm-mount.sh off kali; ~/NixOS/Scripts/vm-mount.sh off win11";
+      vmoff = "[[ $PWD != /mnt/vm-* ]] || cd ~; ~/NixOS/Scripts/vm-mount.sh off kali; ~/NixOS/Scripts/vm-mount.sh off win11";
 
       gaming = "sylvaris set performance true";
       ungaming = "sylvaris set performance false";

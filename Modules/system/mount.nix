@@ -6,6 +6,7 @@
 {
   boot.supportedFilesystems = [
     "btrfs"
+    "ntfs-3g"
   ];
   fileSystems."/data" = {
     device = "/dev/disk/by-uuid/5de2abcd-cc79-4115-bf57-2ffc1a9c428d";
