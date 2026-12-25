@@ -46,10 +46,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1797800788,
-        "narHash": "sha256-c2xdRyf45QepIwZdxsR6XteavSiKmsaMkXCBi8NlMpU=",
+        "lastModified": 1798078708,
+        "narHash": "sha256-JGWpkxdxGzlKZQtRcyFMWHldi4RB5eQBoos0uVeFzsc=",
         "ref": "refs/heads/main",
-        "rev": "b1ef2a674285ab31fb75123c8cb594ec0a52ace2",
+        "rev": "cf6d0032f8d3eddbb39a741aefe7708f98917c78",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/fatumorg/Frepo"
@@ -67,10 +67,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1797895189,
-        "narHash": "sha256-2V/4Rjnoj03zHPd8u4Y1iREXmCli9cF/SktcbP6Ge4I=",
+        "lastModified": 1798081427,
+        "narHash": "sha256-jG8yArUAT/y+3AZhlIkb5jQvKiLwk5zS7Osvq5U5FvY=",
         "ref": "refs/heads/master",
-        "rev": "85679df5b9599b65f9585b2cd0a763839bc3b5e5",
+        "rev": "46141248e1f027240150fe3c140c25ec66523efa",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/home-manager"
@@ -130,10 +130,10 @@
         ]
       },
       "locked": {
-        "dirtyRev": "3b677d2d8411669110bc90eb2df1e0f72de54890-dirty",
-        "dirtyShortRev": "3b677d2-dirty",
-        "lastModified": 1797798426,
-        "narHash": "sha256-D6nofcP0IJQp1xYPg07OxmvUnF6Qn1Zslh3vQZJmFbU=",
+        "dirtyRev": "8342df4968a25c73b1ac0641fb859eb8221608a1-dirty",
+        "dirtyShortRev": "8342df4-dirty",
+        "lastModified": 1798162672,
+        "narHash": "sha256-PDAoWgUEDQHD5BAi/bCo3l17qMMnS/bgDe4zEN3GlK4=",
         "type": "git",
         "url": "file:///data/Coding/Linux/Sylvaris"
       },
@@ -173,10 +173,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1797731597,
-        "narHash": "sha256-Y8I+0CK30+qMQf6cTrmoZf6ibBicKwTOfHiwmMUbx1k=",
+        "lastModified": 1798123618,
+        "narHash": "sha256-98XLyk/pMRWQTxp8QLXclya7BVyh93wDihsD/ldkYVE=",
         "ref": "refs/heads/main",
-        "rev": "7f20ff3dfab3ff8ef4099cb401e565aba728c790",
+        "rev": "69251743bd1dba9b347f2017d9c5d43ec271854f",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/0xc000022070/zen-browser-flake"
