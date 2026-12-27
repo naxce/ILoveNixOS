@@ -322,7 +322,6 @@ in
   home.packages = [
     inputs.frepo.packages.${pkgs.system}.fatest
     inputs.frepo.packages.${pkgs.system}.codedesk
-    inputs.deadlock-plus.packages.${pkgs.system}.default
     inputs.frepo.packages.${pkgs.system}.tempinfocli
     inputs.frepo.packages.${pkgs.system}.archon
 

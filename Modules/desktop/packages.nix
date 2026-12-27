@@ -66,7 +66,6 @@ in
     kdePackages.partitionmanager
 
     photocraft
-    libreoffice-qt
     grim
     slurp
     wl-clipboard

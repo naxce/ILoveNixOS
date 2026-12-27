@@ -43,7 +43,7 @@
   programs.sylvaris.fileChooser.enable = true;
 
   services.vice.enable = true;
-  services.vice.package = pkgs.vice-clipper.overridePythonAttrs { doCheck = false; };
+  services.vice.package = pkgs.vice-clipper.overridePythonAttrs { pname = "vice"; doCheck = false; };
   services.usbmuxd.enable = true;
 
   programs.sylvaris.greeter = {

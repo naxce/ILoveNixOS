@@ -17,28 +17,6 @@
         "url": "https://github.com/yokoffing/Betterfox"
       }
     },
-    "deadlock-plus": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1797003471,
-        "narHash": "sha256-ZKFATtM6StVXtwBuPIHWZ5LJyXfG5/SrozMR0ommuXk=",
-        "ref": "feat/nix-flake",
-        "rev": "3e6514bd5d645d8226daa6c17787f7613976d8ee",
-        "shallow": true,
-        "type": "git",
-        "url": "https://github.com/naxce/deadlock-plus"
-      },
-      "original": {
-        "ref": "feat/nix-flake",
-        "shallow": true,
-        "type": "git",
-        "url": "https://github.com/naxce/deadlock-plus"
-      }
-    },
     "frepo": {
       "inputs": {
         "nixpkgs": [
@@ -113,7 +91,6 @@
     "root": {
       "inputs": {
         "betterfox": "betterfox",
-        "deadlock-plus": "deadlock-plus",
         "frepo": "frepo",
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs",
