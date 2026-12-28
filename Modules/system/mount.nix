@@ -8,6 +8,17 @@
     "btrfs"
     "ntfs-3g"
   ];
+  boot.initrd.luks.devices = {
+    cryptroot = {
+      device = "/dev/disk/by-partuuid/b05610c5-774f-448a-b7f1-4872d62f33f4";
+      allowDiscards = true;
+    };
+    cryptdata = {
+      device = "/dev/disk/by-partuuid/568dd229-0bbb-4b8a-9069-e33cc0f005e3";
+      allowDiscards = true;
+    };
+  };
+
   fileSystems."/data" = {
     device = "/dev/disk/by-uuid/5de2abcd-cc79-4115-bf57-2ffc1a9c428d";
     fsType = "btrfs";
@@ -27,7 +38,11 @@
 
   swapDevices = [
     {
-      device = "/dev/disk/by-uuid/67298a78-e4a6-4815-afc5-1ef2cb16464e";
+      device = "/dev/disk/by-partuuid/eba77010-c074-4406-9547-7142412d0b4e";
+      randomEncryption = {
+        enable = true;
+        allowDiscards = true;
+      };
     }
   ];
 }
