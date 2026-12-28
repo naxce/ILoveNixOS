@@ -29,6 +29,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
     };
+    lanzaboote = {
+      url = "github:nix-community/lanzaboote/v1.2.0";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -51,6 +55,7 @@
           inherit system;
           specialArgs = { inherit inputs pkgs-fonts; };
           modules = [
+            inputs.lanzaboote.nixosModules.lanzaboote
             ./configuration.nix
             home-manager.nixosModules.home-manager
             {
