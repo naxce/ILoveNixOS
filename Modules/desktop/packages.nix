@@ -53,6 +53,7 @@ in
     htop
     xnconvert
     qemu
+    spice-gtk
     libvirt
     virt-manager
     lm_sensors
@@ -237,17 +238,18 @@ in
     "pnpm-10.29.2"
   ];
 
-  fonts.packages =
-    [ apple-color-emoji ]
-    ++ (with pkgs; [
-      inter
-      noto-fonts
-      nerd-fonts.symbols-only
-    ])
-    ++ (with pkgs-fonts; [
-      jetbrains-mono
-      nerd-fonts.jetbrains-mono
-    ]);
+  fonts.packages = [
+    apple-color-emoji
+  ]
+  ++ (with pkgs; [
+    inter
+    noto-fonts
+    nerd-fonts.symbols-only
+  ])
+  ++ (with pkgs-fonts; [
+    jetbrains-mono
+    nerd-fonts.jetbrains-mono
+  ]);
 
   services.flatpak.enable = true;
   programs.nix-ld.enable = true;
