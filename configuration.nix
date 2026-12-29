@@ -41,6 +41,20 @@
 
   programs.sylvaris.cameraSwitch.enable = true;
   programs.sylvaris.fileChooser.enable = true;
+  programs.sylvaris.vaults.enable = true;
+  programs.sylvaris.bootScreen = {
+    enable = true;
+    colors = {
+      base = "#16070D";
+      surface = "#2A101B";
+      text = "#FFE8EF";
+      textSoft = "#F0BCCC";
+      textDim = "#D08A9F";
+      accent = "#9B1743";
+      accentHi = "#D52B5C";
+      danger = "#F05B65";
+    };
+  };
 
   services.vice.enable = true;
   services.vice.package = pkgs.vice-clipper.overridePythonAttrs {

@@ -55,10 +55,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1798078708,
-        "narHash": "sha256-JGWpkxdxGzlKZQtRcyFMWHldi4RB5eQBoos0uVeFzsc=",
+        "lastModified": 1798558854,
+        "narHash": "sha256-nBcOoGn9mV8OTqtk8OnlVmrlHbQtypdZGMEDayZTRH4=",
         "ref": "refs/heads/main",
-        "rev": "cf6d0032f8d3eddbb39a741aefe7708f98917c78",
+        "rev": "95dd4076cc1b2827034e78f2a72b18086a5de50b",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/fatumorg/Frepo"
@@ -76,10 +76,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1798411770,
-        "narHash": "sha256-Fq6dx5k1qIfEomYQ8AI6b6bGb654LTu9h2vHEw7RZeE=",
+        "lastModified": 1798573129,
+        "narHash": "sha256-+akzL40jdH0rJhOE1eeWabsnyaHXvb7yHxktn0v2xb4=",
         "ref": "refs/heads/master",
-        "rev": "3162f22b2dec3fb49ae04d8b03f50a3cc251f086",
+        "rev": "20766afc95ef131102f8711d0f8f3b36afcb716d",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/home-manager"
@@ -116,11 +116,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1798271609,
-        "narHash": "sha256-ImXzMF0uU8QIoXfKlrcpfTsa22ICVBPxGHyh2TgRhAQ=",
-        "rev": "08188e72276848880a783b2a36619fe3766f3173",
+        "lastModified": 1798465808,
+        "narHash": "sha256-R8a1KR9nCLLKNBob20JM3KihzL5r6rT0UgBOqxfIKhw=",
+        "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1152056.08188e722768/nixexprs.tar.xz"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1153835.c4761e97a7a1/nixexprs.tar.xz"
       },
       "original": {
         "type": "tarball",
@@ -206,10 +206,11 @@
         ]
       },
       "locked": {
-        "dirtyRev": "321dd717c2e21f148eaa8d0e9944cf420caa5b60-dirty",
-        "dirtyShortRev": "321dd71-dirty",
-        "lastModified": 1798169382,
-        "narHash": "sha256-jxDhHkCR9r+liZoMtuVPkQQxnGMVFjIpNWWrXpjdED4=",
+        "lastModified": 1798558779,
+        "narHash": "sha256-7pCY7WX72TI33T76Die6QS5wD5i86oyv6jA0fyQqGHw=",
+        "ref": "refs/heads/main",
+        "rev": "a9b80665ee63190ff8f12df53410548ba8c1d937",
+        "revCount": 503,
         "type": "git",
         "url": "file:///data/Coding/Linux/Sylvaris"
       },

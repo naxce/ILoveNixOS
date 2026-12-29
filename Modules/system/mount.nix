@@ -8,6 +8,8 @@
     "btrfs"
     "ntfs-3g"
   ];
+  environment.systemPackages = [ pkgs.veracrypt ];
+
   boot.initrd.luks.devices = {
     cryptroot = {
       device = "/dev/disk/by-partuuid/b05610c5-774f-448a-b7f1-4872d62f33f4";
