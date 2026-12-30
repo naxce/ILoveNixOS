@@ -11,6 +11,7 @@
   boot.lanzaboote = {
     enable = true;
     pkiBundle = "/var/lib/sbctl";
+    configurationLimit = 5;
   };
 
   environment.systemPackages = [
@@ -21,6 +22,14 @@
   boot.loader.efi.efiSysMountPoint = "/boot";
 
   boot.kernelPackages = pkgs.linuxPackages_latest;
+
+  boot.initrd.kernelModules = [
+    "nvidia"
+    "nvidia_modeset"
+    "nvidia_uvm"
+    "nvidia_drm"
+  ];
+  boot.plymouth.extraConfig = lib.mkForce "UseSimpledrm=0";
 
   boot.kernelParams = [
     "nvidia-drm.modeset=1"
