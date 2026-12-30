@@ -16,10 +16,5 @@ for _, override in ipairs({
     pcall(require, override)
 end
 
-hl.env("XCURSOR_SIZE", "20")
-hl.env("XCURSOR_THEME", "Bibata-Modern-Classic")
-hl.env("HYPRCURSOR_SIZE", "20")
-hl.env("HYPRCURSOR_THEME", "Bibata-Modern-Classic")
-
 hl.env("GTK_THEME", "adw-gtk3-dark")
 hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")

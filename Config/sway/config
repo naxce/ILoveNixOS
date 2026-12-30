@@ -20,7 +20,6 @@ input type:touchpad {
 input type:pointer {
     accel_profile flat
 }
-seat seat0 xcursor_theme Bibata-Modern-Classic 20
 
 output DP-6 {
     mode 2560x1440@200Hz

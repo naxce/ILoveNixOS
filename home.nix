@@ -39,6 +39,10 @@ in
     settings = {
       themeStateFile = "~/.cache/control-center/theme";
       avatar = "~/Pictures/wallpapers/avatar.png";
+      cursor = {
+        theme = "Bibata-Modern-Classic";
+        size = 20;
+      };
       plugins.enabled = {
         diver = true;
         airpods = true;
@@ -154,15 +158,6 @@ in
   home.sessionPath = [
     "$HOME/.local/bin"
   ];
-
-  home.pointerCursor = {
-    enable = true;
-    name = "Bibata-Modern-Classic";
-    package = pkgs.bibata-cursors;
-    size = 5;
-    gtk.enable = true;
-    x11.enable = true;
-  };
 
   gtk = {
     enable = true;
