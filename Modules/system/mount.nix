@@ -27,8 +27,12 @@
     options = [ "nofail" ];
   };
 
+  environment.etc.crypttab.text = ''
+    windows /dev/disk/by-partuuid/49892bf3-9031-4d44-a04b-3b10d15804a4 /var/lib/bitlocker/windows.key bitlk,nofail
+  '';
+
   fileSystems."/windows" = {
-    device = "/dev/disk/by-uuid/FA587C7E587C3B87";
+    device = "/dev/mapper/windows";
     fsType = "ntfs-3g";
     options = [
       "nofail"
