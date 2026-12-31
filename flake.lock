@@ -206,11 +206,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798647253,
-        "narHash": "sha256-9Q5fAiKbvTlFz765RbopFiskgxjPxrduHjoeJch5SpI=",
+        "lastModified": 1798677727,
+        "narHash": "sha256-neOOq48j1hromTfD4ZAKgfe1EP2dMSfokx7VcWDPrcI=",
         "ref": "refs/heads/main",
-        "rev": "5f19c37ca83cd1a626814a6d9c687f90228fbffe",
-        "revCount": 507,
+        "rev": "638f4b6882b64b01dcdbd97e94a8f41e45225d6b",
+        "revCount": 508,
         "type": "git",
         "url": "file:///data/Coding/Linux/Sylvaris"
       },
